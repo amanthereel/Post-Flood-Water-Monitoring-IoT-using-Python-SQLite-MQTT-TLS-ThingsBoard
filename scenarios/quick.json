@@ -1,0 +1,9 @@
+{
+  "name": "quick 50 s check: event, outage across the peak, recovery",
+  "steps": [
+    {"at": 5,  "action": "contamination", "node": "node-1", "severity": 0.6},
+    {"at": 15, "action": "outage_start"},
+    {"at": 32, "action": "outage_end"},
+    {"at": 50, "action": "end"}
+  ]
+}

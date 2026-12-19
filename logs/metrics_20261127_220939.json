@@ -1,0 +1,48 @@
+{
+  "run_id": "20261127_220939",
+  "nodes": {
+    "node-1": {
+      "generated": 350,
+      "synced": 250,
+      "pending": 100,
+      "evicted": 0,
+      "delivery_ratio_pct": 71.43,
+      "data_loss_rows": 0,
+      "data_loss_pct": 0.0
+    },
+    "node-2": {
+      "generated": 350,
+      "synced": 250,
+      "pending": 100,
+      "evicted": 0,
+      "delivery_ratio_pct": 71.43,
+      "data_loss_rows": 0,
+      "data_loss_pct": 0.0
+    },
+    "node-3": {
+      "generated": 350,
+      "synced": 250,
+      "pending": 100,
+      "evicted": 0,
+      "delivery_ratio_pct": 71.43,
+      "data_loss_rows": 0,
+      "data_loss_pct": 0.0
+    }
+  },
+  "latency_ms_live": {
+    "n": 750,
+    "mean": 389.8,
+    "median": 315.0,
+    "p95": 881.2,
+    "max": 2831
+  },
+  "latency_ms_replayed": {
+    "n": 0
+  },
+  "replays": [],
+  "total": {
+    "generated": 1050,
+    "synced": 750,
+    "delivery_ratio_pct": 71.43
+  }
+}

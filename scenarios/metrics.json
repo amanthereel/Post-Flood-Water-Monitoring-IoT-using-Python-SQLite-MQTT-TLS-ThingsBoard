@@ -1,0 +1,13 @@
+{
+  "name": "metrics run - repeated live events (alarm delay), one 120 s outage (recovery, flush, loss)",
+  "steps": [
+    {"at": 20,  "action": "contamination", "node": "node-1", "severity": 0.60},
+    {"at": 30,  "action": "contamination", "node": "node-2", "severity": 0.50},
+    {"at": 260, "action": "supply_cut",     "node": "node-3"},
+    {"at": 290, "action": "supply_restore", "node": "node-3"},
+    {"at": 310, "action": "contamination", "node": "node-3", "severity": 0.60},
+    {"at": 500, "action": "outage_start"},
+    {"at": 620, "action": "outage_end"},
+    {"at": 700, "action": "end"}
+  ]
+}

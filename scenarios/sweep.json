@@ -1,0 +1,8 @@
+{
+  "name": "batch-size sweep - one 120 s outage with a known buffer depth (~60 rows per node)",
+  "steps": [
+    {"at": 10,  "action": "outage_start"},
+    {"at": 130, "action": "outage_end"},
+    {"at": 160, "action": "end"}
+  ]
+}

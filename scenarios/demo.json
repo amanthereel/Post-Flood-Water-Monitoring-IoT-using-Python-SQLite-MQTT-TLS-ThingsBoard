@@ -1,0 +1,12 @@
+{
+  "name": "demo - baseline, intrusion, outage during peak, recovery, supply cut",
+  "steps": [
+    {"at": 20,  "action": "contamination", "node": "node-1", "severity": 0.60},
+    {"at": 35,  "action": "contamination", "node": "node-2", "severity": 0.40},
+    {"at": 60,  "action": "outage_start"},
+    {"at": 130, "action": "outage_end"},
+    {"at": 160, "action": "supply_cut",     "node": "node-3"},
+    {"at": 190, "action": "supply_restore", "node": "node-3"},
+    {"at": 300, "action": "end"}
+  ]
+}

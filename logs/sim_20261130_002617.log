@@ -1,0 +1,77 @@
+00:26:17.257 INFO    SYSTEM   === Edge simulator start | scenario='demo - baseline, intrusion, outage during peak, recovery, supply cut' profile=demo interval=2.0s seed=42 mode=LIVE MQTT/TLS ===
+00:26:17.257 INFO    SYSTEM   MQTT target mqtt.thingsboard.cloud:8883 tls=True
+00:26:17.458 INFO    SYSTEM   node-1 'Dhunche Intake' lat=28.1065 lon=85.2976
+00:26:17.557 INFO    SYSTEM   node-2 'Syaphrubesi Tank' lat=28.1636 lon=85.3317
+00:26:17.658 INFO    SYSTEM   node-3 'Trishuli Bazaar Point' lat=27.9167 lon=85.1500
+00:26:17.658 INFO    SYSTEM   commands: e [n] [sev] event | s [n] supply cut | r [n] restore | o outage | u outage end | q quit   (n = node number, omit = all)
+00:26:17.658 INFO    DATA     node-1 ph=7.23 turb=3.8 tds=167 temp=18.9 flow=13.8 rssi=-86 [NORMAL]
+00:26:17.658 INFO    BUFFER   node-1 BUFFERED ts=1795977677658 depth=1/5000 rows (db=buffer_20261130_002617_node-1.db)
+00:26:17.658 INFO    DATA     node-2 ph=7.19 turb=5.3 tds=215 temp=19.4 flow=10.6 rssi=-87 [NORMAL]
+00:26:17.658 INFO    LINK     node-1 LINK waiting for first connection | buffering to SQLite, depth=1
+00:26:17.668 INFO    BUFFER   node-2 BUFFERED ts=1795977677658 depth=1/5000 rows (db=buffer_20261130_002617_node-2.db)
+00:26:17.668 INFO    DATA     node-3 ph=7.26 turb=5.1 tds=196 temp=19.7 flow=13.3 rssi=-78 [NORMAL]
+00:26:17.668 INFO    LINK     node-2 LINK waiting for first connection | buffering to SQLite, depth=1
+00:26:17.670 INFO    BUFFER   node-3 BUFFERED ts=1795977677658 depth=1/5000 rows (db=buffer_20261130_002617_node-3.db)
+00:26:17.671 INFO    LINK     node-3 LINK waiting for first connection | buffering to SQLite, depth=1
+00:26:18.728 INFO    LINK     node-1 MQTT connected (TLS)
+00:26:18.749 INFO    LINK     node-2 MQTT connected (TLS)
+00:26:18.859 INFO    LINK     node-3 MQTT connected (TLS)
+00:26:19.172 INFO    LINK     node-1 LINK OFFLINE -> ONLINE | link restored, 1 rows pending
+00:26:19.181 INFO    LINK     node-2 LINK OFFLINE -> ONLINE | link restored, 1 rows pending
+00:26:19.181 INFO    LINK     node-3 LINK OFFLINE -> ONLINE | link restored, 1 rows pending
+00:26:19.655 INFO    DATA     node-1 ph=7.26 turb=4.0 tds=168 temp=19.0 flow=13.8 rssi=-85 [NORMAL]
+00:26:19.658 INFO    DATA     node-2 ph=7.20 turb=5.1 tds=213 temp=19.5 flow=10.7 rssi=-88 [NORMAL]
+00:26:19.659 INFO    DATA     node-3 ph=7.27 turb=5.4 tds=193 temp=19.8 flow=13.1 rssi=-78 [NORMAL]
+00:26:21.648 INFO    DATA     node-1 ph=7.24 turb=4.0 tds=168 temp=19.1 flow=13.6 rssi=-85 [NORMAL]
+00:26:21.648 INFO    DATA     node-2 ph=7.23 turb=5.2 tds=219 temp=19.7 flow=11.1 rssi=-87 [NORMAL]
+00:26:21.654 INFO    DATA     node-3 ph=7.30 turb=5.4 tds=189 temp=20.0 flow=13.2 rssi=-78 [NORMAL]
+00:26:23.657 INFO    DATA     node-1 ph=7.27 turb=3.9 tds=172 temp=19.2 flow=13.3 rssi=-85 [NORMAL]
+00:26:23.658 INFO    DATA     node-2 ph=7.16 turb=4.9 tds=219 temp=19.8 flow=10.9 rssi=-88 [NORMAL]
+00:26:23.658 INFO    DATA     node-3 ph=7.29 turb=5.4 tds=186 temp=20.1 flow=12.8 rssi=-78 [NORMAL]
+00:26:25.651 INFO    DATA     node-1 ph=7.26 turb=3.9 tds=173 temp=19.4 flow=12.9 rssi=-85 [NORMAL]
+00:26:25.651 INFO    DATA     node-2 ph=7.21 turb=5.3 tds=222 temp=19.9 flow=10.8 rssi=-89 [NORMAL]
+00:26:25.655 INFO    DATA     node-3 ph=7.32 turb=5.6 tds=188 temp=20.3 flow=12.5 rssi=-79 [NORMAL]
+00:26:27.643 INFO    DATA     node-1 ph=7.30 turb=4.2 tds=170 temp=19.5 flow=13.2 rssi=-84 [NORMAL]
+00:26:27.646 INFO    DATA     node-2 ph=7.21 turb=5.5 tds=220 temp=20.1 flow=10.1 rssi=-89 [NORMAL]
+00:26:27.649 INFO    DATA     node-3 ph=7.32 turb=5.6 tds=188 temp=20.5 flow=12.3 rssi=-78 [NORMAL]
+00:26:29.652 INFO    DATA     node-1 ph=7.27 turb=4.3 tds=169 temp=19.8 flow=13.5 rssi=-83 [NORMAL]
+00:26:29.656 INFO    DATA     node-2 ph=7.25 turb=5.5 tds=223 temp=20.2 flow=10.6 rssi=-88 [NORMAL]
+00:26:29.658 INFO    DATA     node-3 ph=7.34 turb=5.6 tds=188 temp=20.6 flow=12.1 rssi=-78 [NORMAL]
+00:26:31.646 INFO    DATA     node-1 ph=7.29 turb=4.1 tds=168 temp=19.9 flow=13.9 rssi=-84 [NORMAL]
+00:26:31.648 INFO    DATA     node-2 ph=7.19 turb=5.5 tds=224 temp=20.3 flow=9.7 rssi=-86 [NORMAL]
+00:26:31.648 INFO    DATA     node-3 ph=7.34 turb=5.8 tds=185 temp=20.9 flow=12.1 rssi=-79 [NORMAL]
+00:26:33.656 INFO    DATA     node-1 ph=7.33 turb=4.2 tds=169 temp=20.1 flow=13.9 rssi=-83 [NORMAL]
+00:26:33.659 INFO    DATA     node-2 ph=7.20 turb=5.2 tds=227 temp=20.5 flow=9.6 rssi=-86 [NORMAL]
+00:26:33.659 INFO    DATA     node-3 ph=7.31 turb=6.2 tds=185 temp=21.0 flow=12.4 rssi=-80 [NORMAL]
+00:26:35.649 INFO    DATA     node-1 ph=7.33 turb=4.1 tds=173 temp=20.3 flow=13.9 rssi=-82 [NORMAL]
+00:26:35.652 INFO    DATA     node-2 ph=7.21 turb=5.1 tds=220 temp=20.7 flow=9.1 rssi=-87 [NORMAL]
+00:26:35.655 INFO    DATA     node-3 ph=7.33 turb=6.5 tds=180 temp=21.2 flow=12.2 rssi=-80 [NORMAL]
+00:26:37.658 WARNING SCENARIO t=  20.0s src=timeline ACTION contamination node=node-1 severity=0.60 (peak turbidity ~480 NTU)
+00:26:37.658 INFO    DATA     node-1 ph=7.37 turb=4.3 tds=170 temp=20.4 flow=13.9 rssi=-81 [NORMAL]
+00:26:37.661 INFO    DATA     node-2 ph=7.23 turb=4.9 tds=223 temp=20.8 flow=9.4 rssi=-86 [NORMAL]
+00:26:37.667 INFO    DATA     node-3 ph=7.30 turb=5.9 tds=184 temp=21.3 flow=12.7 rssi=-79 [NORMAL]
+00:26:39.654 INFO    DATA     node-1 ph=7.34 turb=12.0 tds=168 temp=20.5 flow=16.7 rssi=-81 [NORMAL]
+00:26:39.658 INFO    DATA     node-2 ph=7.21 turb=5.1 tds=214 temp=21.0 flow=9.2 rssi=-88 [NORMAL]
+00:26:39.660 INFO    DATA     node-3 ph=7.28 turb=6.0 tds=186 temp=21.5 flow=12.8 rssi=-78 [NORMAL]
+00:26:41.648 WARNING STATE    node-1 NORMAL -> RISING
+00:26:41.648 INFO    DATA     node-1 ph=7.35 turb=35.9 tds=175 temp=20.6 flow=11.4 rssi=-81 [RISING]
+00:26:41.648 INFO    DATA     node-2 ph=7.24 turb=5.2 tds=216 temp=21.1 flow=9.3 rssi=-88 [NORMAL]
+00:26:41.648 INFO    DATA     node-3 ph=7.29 turb=6.2 tds=179 temp=21.7 flow=12.8 rssi=-77 [NORMAL]
+00:26:43.643 INFO    DATA     node-1 ph=7.29 turb=69.1 tds=191 temp=20.8 flow=13.2 rssi=-82 [RISING]
+00:26:43.643 WARNING THRESH   node-1 BREACH High Turbidity (Warning) (turbidity_ntu=69.1) ts_ms=1795977703643
+00:26:43.646 INFO    DATA     node-2 ph=7.22 turb=5.4 tds=217 temp=21.2 flow=9.7 rssi=-89 [NORMAL]
+00:26:43.646 INFO    DATA     node-3 ph=7.31 turb=6.0 tds=179 temp=21.9 flow=12.7 rssi=-77 [NORMAL]
+00:26:45.655 INFO    DATA     node-1 ph=7.21 turb=111.8 tds=205 temp=20.9 flow=14.7 rssi=-81 [RISING]
+00:26:45.656 INFO    DATA     node-2 ph=7.21 turb=5.7 tds=218 temp=21.4 flow=9.8 rssi=-88 [NORMAL]
+00:26:45.661 INFO    DATA     node-3 ph=7.31 turb=6.0 tds=179 temp=22.1 flow=12.7 rssi=-76 [NORMAL]
+00:26:47.648 INFO    DATA     node-1 ph=7.08 turb=171.7 tds=231 temp=21.0 flow=12.4 rssi=-80 [RISING]
+00:26:47.648 INFO    DATA     node-2 ph=7.20 turb=5.4 tds=217 temp=21.5 flow=9.8 rssi=-87 [NORMAL]
+00:26:47.648 INFO    DATA     node-3 ph=7.33 turb=5.8 tds=179 temp=22.2 flow=12.2 rssi=-77 [NORMAL]
+00:26:47.864 INFO    SYSTEM   interrupted by user
+00:26:47.966 WARNING LINK     node-1 NETWORK FAILURE - connection lost (Normal disconnection); paho will retry with backoff
+00:26:47.966 INFO    LINK     node-1 sink closed | {'generated': 16, 'synced': 16, 'pending': 0, 'evicted': 0}
+00:26:47.970 WARNING LINK     node-2 NETWORK FAILURE - connection lost (Normal disconnection); paho will retry with backoff
+00:26:47.970 INFO    LINK     node-2 sink closed | {'generated': 16, 'synced': 16, 'pending': 0, 'evicted': 0}
+00:26:47.976 WARNING LINK     node-3 NETWORK FAILURE - connection lost (Normal disconnection); paho will retry with backoff
+00:26:47.977 INFO    LINK     node-3 sink closed | {'generated': 16, 'synced': 16, 'pending': 0, 'evicted': 0}
+00:26:47.982 INFO    SYSTEM   === stop | generated={'node-1': 16, 'node-2': 16, 'node-3': 16} | log=sim_20261130_002617.log ===

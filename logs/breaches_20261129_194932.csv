@@ -1,0 +1,6 @@
+ts_ms,node,rule,event,value
+1795961098612,node-1,High Turbidity (Warning),BREACH,69.4
+1795961104611,node-1,Gross Contamination (Critical),BREACH,218.2
+1795961110625,node-1,pH Low (Critical),BREACH,6.48
+1795961114630,node-2,High Turbidity (Warning),BREACH,50.4
+1795961118618,node-1,High TDS (Critical),BREACH,525.0

@@ -1,0 +1,317 @@
+20:14:04.708 INFO    SYSTEM   === Edge simulator start | scenario='quick 50 s check: event, outage across the peak, recovery' profile=demo interval=1.0s seed=42 mode=LIVE MQTT/TLS ===
+20:14:04.709 INFO    SYSTEM   MQTT target mqtt.thingsboard.cloud:8883 tls=True
+20:14:05.031 INFO    SYSTEM   node-1 'Dhunche Intake' lat=28.1065 lon=85.2976
+20:14:05.134 INFO    SYSTEM   node-2 'Syaphrubesi Tank' lat=28.1636 lon=85.3317
+20:14:05.242 INFO    SYSTEM   node-3 'Trishuli Bazaar Point' lat=27.9167 lon=85.1500
+20:14:05.242 INFO    SYSTEM   commands: e [n] [sev] event | s [n] supply cut | r [n] restore | o outage | u outage end | q quit   (n = node number, omit = all)
+20:14:05.243 INFO    DATA     node-1 ph=7.23 turb=3.8 tds=168 temp=18.9 flow=13.8 rssi=-86 [NORMAL]
+20:14:05.245 INFO    BUFFER   node-1 BUFFERED ts=1795962545243 depth=1/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:05.245 INFO    DATA     node-2 ph=7.20 turb=5.3 tds=215 temp=19.4 flow=10.6 rssi=-87 [NORMAL]
+20:14:05.245 INFO    LINK     node-1 LINK waiting for first connection | buffering to SQLite, depth=1
+20:14:05.249 INFO    BUFFER   node-2 BUFFERED ts=1795962545243 depth=1/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:05.249 INFO    DATA     node-3 ph=7.26 turb=5.1 tds=195 temp=19.7 flow=13.2 rssi=-78 [NORMAL]
+20:14:05.249 INFO    LINK     node-2 LINK waiting for first connection | buffering to SQLite, depth=1
+20:14:05.251 INFO    BUFFER   node-3 BUFFERED ts=1795962545243 depth=1/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:05.252 INFO    LINK     node-3 LINK waiting for first connection | buffering to SQLite, depth=1
+20:14:06.252 INFO    DATA     node-1 ph=7.26 turb=4.0 tds=168 temp=18.9 flow=13.8 rssi=-85 [NORMAL]
+20:14:06.252 INFO    BUFFER   node-1 BUFFERED ts=1795962546252 depth=2/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:06.252 INFO    DATA     node-2 ph=7.20 turb=5.2 tds=213 temp=19.5 flow=10.6 rssi=-87 [NORMAL]
+20:14:06.258 INFO    BUFFER   node-2 BUFFERED ts=1795962546252 depth=2/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:06.259 INFO    DATA     node-3 ph=7.26 turb=5.3 tds=193 temp=19.7 flow=13.0 rssi=-78 [NORMAL]
+20:14:06.261 INFO    BUFFER   node-3 BUFFERED ts=1795962546252 depth=2/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:06.361 INFO    LINK     node-2 MQTT connected (TLS)
+20:14:06.375 INFO    LINK     node-1 MQTT connected (TLS)
+20:14:06.769 INFO    LINK     node-1 LINK OFFLINE -> ONLINE | link restored, 2 rows pending
+20:14:06.769 INFO    LINK     node-2 LINK OFFLINE -> ONLINE | link restored, 2 rows pending
+20:14:07.246 INFO    DATA     node-1 ph=7.23 turb=3.9 tds=168 temp=18.9 flow=13.7 rssi=-85 [NORMAL]
+20:14:07.249 INFO    DATA     node-2 ph=7.24 turb=5.3 tds=217 temp=19.5 flow=10.9 rssi=-87 [NORMAL]
+20:14:07.251 INFO    DATA     node-3 ph=7.28 turb=5.3 tds=190 temp=19.8 flow=13.1 rssi=-78 [NORMAL]
+20:14:07.254 INFO    BUFFER   node-3 BUFFERED ts=1795962547246 depth=3/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:07.707 INFO    LINK     node-3 MQTT connected (TLS)
+20:14:07.762 INFO    LINK     node-3 LINK OFFLINE -> ONLINE | link restored, 3 rows pending
+20:14:08.239 INFO    DATA     node-1 ph=7.26 turb=3.8 tds=171 temp=19.0 flow=13.4 rssi=-85 [NORMAL]
+20:14:08.242 INFO    DATA     node-2 ph=7.17 turb=5.1 tds=217 temp=19.6 flow=10.7 rssi=-88 [NORMAL]
+20:14:08.245 INFO    DATA     node-3 ph=7.28 turb=5.4 tds=187 temp=19.9 flow=12.8 rssi=-78 [NORMAL]
+20:14:09.248 INFO    DATA     node-1 ph=7.25 turb=3.9 tds=173 temp=19.1 flow=13.1 rssi=-85 [NORMAL]
+20:14:09.252 INFO    DATA     node-2 ph=7.22 turb=5.3 tds=220 temp=19.6 flow=10.7 rssi=-88 [NORMAL]
+20:14:09.255 INFO    DATA     node-3 ph=7.30 turb=5.5 tds=190 temp=20.0 flow=12.6 rssi=-79 [NORMAL]
+20:14:10.243 WARNING SCENARIO t=   5.0s src=timeline ACTION contamination node=node-1 severity=0.60 (peak turbidity ~480 NTU)
+20:14:10.243 INFO    DATA     node-1 ph=7.28 turb=4.1 tds=169 temp=19.2 flow=13.3 rssi=-85 [NORMAL]
+20:14:10.245 INFO    DATA     node-2 ph=7.22 turb=5.5 tds=218 temp=19.7 flow=10.2 rssi=-88 [NORMAL]
+20:14:10.248 INFO    DATA     node-3 ph=7.30 turb=5.5 tds=189 temp=20.1 flow=12.5 rssi=-78 [NORMAL]
+20:14:11.236 INFO    DATA     node-1 ph=7.26 turb=6.1 tds=169 temp=19.3 flow=16.7 rssi=-84 [NORMAL]
+20:14:11.240 INFO    DATA     node-2 ph=7.25 turb=5.5 tds=221 temp=19.8 flow=10.5 rssi=-88 [NORMAL]
+20:14:11.242 INFO    DATA     node-3 ph=7.32 turb=5.5 tds=190 temp=20.2 flow=12.3 rssi=-78 [NORMAL]
+20:14:12.246 INFO    DATA     node-1 ph=7.27 turb=11.4 tds=169 temp=19.4 flow=16.6 rssi=-85 [NORMAL]
+20:14:12.250 INFO    DATA     node-2 ph=7.19 turb=5.4 tds=222 temp=19.8 flow=9.9 rssi=-87 [NORMAL]
+20:14:12.252 INFO    DATA     node-3 ph=7.32 turb=5.6 tds=187 temp=20.3 flow=12.3 rssi=-79 [NORMAL]
+20:14:13.239 WARNING STATE    node-1 NORMAL -> RISING
+20:14:13.239 INFO    DATA     node-1 ph=7.29 turb=21.1 tds=170 temp=19.5 flow=13.8 rssi=-84 [RISING]
+20:14:13.244 INFO    DATA     node-2 ph=7.20 turb=5.2 tds=224 temp=19.9 flow=9.8 rssi=-87 [NORMAL]
+20:14:13.247 INFO    DATA     node-3 ph=7.29 turb=5.9 tds=187 temp=20.3 flow=12.5 rssi=-80 [NORMAL]
+20:14:14.249 INFO    DATA     node-1 ph=7.28 turb=33.2 tds=176 temp=19.5 flow=11.7 rssi=-83 [RISING]
+20:14:14.252 INFO    DATA     node-2 ph=7.22 turb=5.2 tds=218 temp=20.0 flow=9.4 rssi=-87 [NORMAL]
+20:14:14.255 INFO    DATA     node-3 ph=7.31 turb=6.2 tds=184 temp=20.4 flow=12.4 rssi=-79 [NORMAL]
+20:14:15.242 INFO    DATA     node-1 ph=7.30 turb=49.1 tds=177 temp=19.6 flow=11.8 rssi=-83 [RISING]
+20:14:15.242 INFO    DATA     node-2 ph=7.23 turb=5.0 tds=222 temp=20.1 flow=9.6 rssi=-87 [NORMAL]
+20:14:15.248 INFO    DATA     node-3 ph=7.29 turb=5.7 tds=187 temp=20.5 flow=12.8 rssi=-79 [NORMAL]
+20:14:16.251 INFO    DATA     node-1 ph=7.26 turb=69.9 tds=180 temp=19.6 flow=13.7 rssi=-83 [RISING]
+20:14:16.251 WARNING THRESH   node-1 BREACH High Turbidity (Warning) (turbidity_ntu=69.9) ts_ms=1795962556251
+20:14:16.254 INFO    DATA     node-2 ph=7.22 turb=5.2 tds=214 temp=20.2 flow=9.4 rssi=-88 [NORMAL]
+20:14:16.257 INFO    DATA     node-3 ph=7.27 turb=5.8 tds=188 temp=20.6 flow=12.8 rssi=-78 [NORMAL]
+20:14:17.245 INFO    DATA     node-1 ph=7.25 turb=96.2 tds=188 temp=19.7 flow=14.8 rssi=-83 [RISING]
+20:14:17.249 INFO    DATA     node-2 ph=7.24 turb=5.3 tds=216 temp=20.2 flow=9.5 rssi=-88 [NORMAL]
+20:14:17.251 INFO    DATA     node-3 ph=7.29 turb=6.0 tds=183 temp=20.7 flow=12.8 rssi=-77 [NORMAL]
+20:14:18.238 INFO    DATA     node-1 ph=7.20 turb=115.2 tds=202 temp=19.8 flow=14.5 rssi=-83 [RISING]
+20:14:18.242 INFO    DATA     node-2 ph=7.23 turb=5.4 tds=217 temp=20.3 flow=9.8 rssi=-88 [NORMAL]
+20:14:18.244 INFO    DATA     node-3 ph=7.29 turb=5.8 tds=183 temp=20.8 flow=12.8 rssi=-77 [NORMAL]
+20:14:19.248 INFO    DATA     node-1 ph=7.15 turb=137.5 tds=210 temp=19.8 flow=13.3 rssi=-83 [RISING]
+20:14:19.251 INFO    DATA     node-2 ph=7.22 turb=5.6 tds=217 temp=20.4 flow=9.8 rssi=-88 [NORMAL]
+20:14:19.253 INFO    DATA     node-3 ph=7.30 turb=5.8 tds=183 temp=20.9 flow=12.8 rssi=-77 [NORMAL]
+20:14:20.241 WARNING SCENARIO t=  15.0s src=timeline ACTION outage_start node=node-1 (link DOWN)
+20:14:20.242 INFO    LINK     node-1 MQTT disconnected (simulated outage)
+20:14:20.243 INFO    LINK     node-1 MQTT disconnected (simulated outage)
+20:14:20.243 WARNING SCENARIO t=  15.0s src=timeline ACTION outage_start node=node-2 (link DOWN)
+20:14:20.243 WARNING LINK     node-1 LINK ONLINE -> OFFLINE | buffering to SQLite, depth=0
+20:14:20.243 INFO    LINK     node-2 MQTT disconnected (simulated outage)
+20:14:20.244 INFO    LINK     node-2 MQTT disconnected (simulated outage)
+20:14:20.244 WARNING SCENARIO t=  15.0s src=timeline ACTION outage_start node=node-3 (link DOWN)
+20:14:20.244 WARNING LINK     node-2 LINK ONLINE -> OFFLINE | buffering to SQLite, depth=0
+20:14:20.244 INFO    LINK     node-3 MQTT disconnected (simulated outage)
+20:14:20.244 INFO    LINK     node-3 MQTT disconnected (simulated outage)
+20:14:20.245 INFO    DATA     node-1 ph=7.09 turb=171.9 tds=224 temp=19.9 flow=12.3 rssi=-82 [RISING]
+20:14:20.245 WARNING LINK     node-3 LINK ONLINE -> OFFLINE | buffering to SQLite, depth=0
+20:14:20.247 INFO    BUFFER   node-1 BUFFERED ts=1795962560245 depth=1/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:20.247 INFO    DATA     node-2 ph=7.20 turb=5.4 tds=216 temp=20.4 flow=9.8 rssi=-87 [NORMAL]
+20:14:20.250 INFO    BUFFER   node-2 BUFFERED ts=1795962560245 depth=1/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:20.251 INFO    DATA     node-3 ph=7.31 turb=5.8 tds=184 temp=21.0 flow=12.4 rssi=-77 [NORMAL]
+20:14:20.253 INFO    BUFFER   node-3 BUFFERED ts=1795962560245 depth=1/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:21.238 INFO    DATA     node-1 ph=7.02 turb=189.5 tds=235 temp=19.9 flow=12.5 rssi=-81 [RISING]
+20:14:21.242 INFO    BUFFER   node-1 BUFFERED ts=1795962561238 depth=2/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:21.242 INFO    DATA     node-2 ph=7.23 turb=5.4 tds=217 temp=20.5 flow=10.6 rssi=-88 [NORMAL]
+20:14:21.245 INFO    BUFFER   node-2 BUFFERED ts=1795962561238 depth=2/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:21.245 INFO    DATA     node-3 ph=7.28 turb=5.7 tds=182 temp=21.1 flow=12.5 rssi=-78 [NORMAL]
+20:14:21.250 INFO    BUFFER   node-3 BUFFERED ts=1795962561238 depth=2/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:22.252 INFO    DATA     node-1 ph=6.95 turb=233.4 tds=248 temp=20.0 flow=13.5 rssi=-81 [RISING]
+20:14:22.252 WARNING THRESH   node-1 BREACH Gross Contamination (Critical) (turbidity_ntu=233.4) ts_ms=1795962562252
+20:14:22.260 INFO    BUFFER   node-1 BUFFERED ts=1795962562252 depth=3/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:22.260 INFO    DATA     node-2 ph=7.20 turb=5.1 tds=217 temp=20.5 flow=10.5 rssi=-87 [NORMAL]
+20:14:22.263 INFO    BUFFER   node-2 BUFFERED ts=1795962562252 depth=3/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:22.263 INFO    DATA     node-3 ph=7.32 turb=5.4 tds=184 temp=21.2 flow=12.6 rssi=-78 [NORMAL]
+20:14:22.266 INFO    BUFFER   node-3 BUFFERED ts=1795962562252 depth=3/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:23.251 INFO    DATA     node-1 ph=6.86 turb=259.9 tds=268 temp=20.0 flow=14.3 rssi=-82 [RISING]
+20:14:23.256 INFO    BUFFER   node-1 BUFFERED ts=1795962563251 depth=4/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:23.257 INFO    DATA     node-2 ph=7.17 turb=5.2 tds=216 temp=20.6 flow=10.7 rssi=-87 [NORMAL]
+20:14:23.259 INFO    BUFFER   node-2 BUFFERED ts=1795962563251 depth=4/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:23.259 INFO    DATA     node-3 ph=7.32 turb=5.7 tds=183 temp=21.2 flow=12.5 rssi=-78 [NORMAL]
+20:14:23.262 INFO    BUFFER   node-3 BUFFERED ts=1795962563251 depth=4/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:24.247 INFO    DATA     node-1 ph=6.80 turb=292.8 tds=284 temp=20.0 flow=14.1 rssi=-81 [RISING]
+20:14:24.250 INFO    BUFFER   node-1 BUFFERED ts=1795962564247 depth=5/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:24.251 INFO    DATA     node-2 ph=7.19 turb=4.9 tds=220 temp=20.7 flow=11.1 rssi=-87 [NORMAL]
+20:14:24.253 INFO    BUFFER   node-2 BUFFERED ts=1795962564247 depth=5/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:24.253 INFO    DATA     node-3 ph=7.34 turb=5.5 tds=186 temp=21.3 flow=13.0 rssi=-79 [NORMAL]
+20:14:24.259 INFO    BUFFER   node-3 BUFFERED ts=1795962564247 depth=5/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:25.244 INFO    DATA     node-1 ph=6.78 turb=309.3 tds=301 temp=20.1 flow=13.7 rssi=-81 [RISING]
+20:14:25.244 INFO    BUFFER   node-1 BUFFERED ts=1795962565244 depth=6/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:25.244 INFO    DATA     node-2 ph=7.16 turb=5.1 tds=221 temp=20.8 flow=11.3 rssi=-87 [NORMAL]
+20:14:25.253 INFO    BUFFER   node-2 BUFFERED ts=1795962565244 depth=6/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:25.253 INFO    DATA     node-3 ph=7.33 turb=5.5 tds=188 temp=21.4 flow=12.7 rssi=-78 [NORMAL]
+20:14:25.256 INFO    BUFFER   node-3 BUFFERED ts=1795962565244 depth=6/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:26.241 INFO    DATA     node-1 ph=6.67 turb=330.2 tds=320 temp=20.2 flow=13.4 rssi=-80 [RISING]
+20:14:26.245 INFO    BUFFER   node-1 BUFFERED ts=1795962566241 depth=7/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:26.246 INFO    DATA     node-2 ph=7.18 turb=5.0 tds=212 temp=20.9 flow=11.4 rssi=-86 [NORMAL]
+20:14:26.248 INFO    BUFFER   node-2 BUFFERED ts=1795962566241 depth=7/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:26.248 INFO    DATA     node-3 ph=7.32 turb=5.7 tds=187 temp=21.5 flow=12.5 rssi=-78 [NORMAL]
+20:14:26.251 INFO    BUFFER   node-3 BUFFERED ts=1795962566241 depth=7/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:27.236 INFO    DATA     node-1 ph=6.56 turb=359.4 tds=342 temp=20.2 flow=13.8 rssi=-80 [RISING]
+20:14:27.240 INFO    BUFFER   node-1 BUFFERED ts=1795962567236 depth=8/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:27.240 INFO    DATA     node-2 ph=7.18 turb=4.8 tds=215 temp=21.0 flow=11.2 rssi=-86 [NORMAL]
+20:14:27.243 INFO    BUFFER   node-2 BUFFERED ts=1795962567236 depth=8/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:27.243 INFO    DATA     node-3 ph=7.32 turb=5.9 tds=189 temp=21.5 flow=12.6 rssi=-78 [NORMAL]
+20:14:27.248 INFO    BUFFER   node-3 BUFFERED ts=1795962567236 depth=8/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:28.249 INFO    DATA     node-1 ph=6.50 turb=370.0 tds=362 temp=20.3 flow=14.1 rssi=-80 [RISING]
+20:14:28.254 INFO    BUFFER   node-1 BUFFERED ts=1795962568249 depth=9/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:28.254 INFO    DATA     node-2 ph=7.18 turb=4.9 tds=218 temp=21.1 flow=11.6 rssi=-87 [NORMAL]
+20:14:28.259 INFO    BUFFER   node-2 BUFFERED ts=1795962568249 depth=9/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:28.261 INFO    DATA     node-3 ph=7.30 turb=6.3 tds=188 temp=21.6 flow=12.5 rssi=-78 [NORMAL]
+20:14:28.263 INFO    BUFFER   node-3 BUFFERED ts=1795962568249 depth=9/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:29.248 INFO    DATA     node-1 ph=6.48 turb=432.2 tds=384 temp=20.4 flow=14.1 rssi=-81 [RISING]
+20:14:29.248 WARNING THRESH   node-1 BREACH pH Low (Critical) (ph=6.48) ts_ms=1795962569248
+20:14:29.248 INFO    BUFFER   node-1 BUFFERED ts=1795962569248 depth=10/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:29.248 INFO    DATA     node-2 ph=7.19 turb=4.7 tds=212 temp=21.2 flow=11.4 rssi=-87 [NORMAL]
+20:14:29.253 INFO    BUFFER   node-2 BUFFERED ts=1795962569248 depth=10/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:29.253 INFO    DATA     node-3 ph=7.33 turb=6.2 tds=187 temp=21.6 flow=12.7 rssi=-77 [NORMAL]
+20:14:29.253 INFO    BUFFER   node-3 BUFFERED ts=1795962569248 depth=10/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:30.241 INFO    DATA     node-1 ph=6.39 turb=433.7 tds=404 temp=20.3 flow=14.3 rssi=-80 [RISING]
+20:14:30.242 INFO    BUFFER   node-1 BUFFERED ts=1795962570241 depth=11/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:30.242 INFO    DATA     node-2 ph=7.20 turb=4.9 tds=212 temp=21.2 flow=11.7 rssi=-87 [NORMAL]
+20:14:30.242 INFO    BUFFER   node-2 BUFFERED ts=1795962570241 depth=11/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:30.242 INFO    DATA     node-3 ph=7.28 turb=6.0 tds=188 temp=21.7 flow=12.5 rssi=-78 [NORMAL]
+20:14:30.242 INFO    BUFFER   node-3 BUFFERED ts=1795962570241 depth=11/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:31.253 INFO    DATA     node-1 ph=6.32 turb=438.3 tds=422 temp=20.4 flow=14.1 rssi=-80 [RISING]
+20:14:31.257 INFO    BUFFER   node-1 BUFFERED ts=1795962571253 depth=12/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:31.257 INFO    DATA     node-2 ph=7.16 turb=4.9 tds=214 temp=21.3 flow=11.7 rssi=-87 [NORMAL]
+20:14:31.257 INFO    BUFFER   node-2 BUFFERED ts=1795962571253 depth=12/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:31.257 INFO    DATA     node-3 ph=7.29 turb=5.8 tds=191 temp=21.7 flow=12.2 rssi=-78 [NORMAL]
+20:14:31.257 INFO    BUFFER   node-3 BUFFERED ts=1795962571253 depth=12/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:32.250 INFO    DATA     node-1 ph=6.24 turb=460.5 tds=444 temp=20.4 flow=14.0 rssi=-80 [RISING]
+20:14:32.254 INFO    BUFFER   node-1 BUFFERED ts=1795962572250 depth=13/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:32.254 INFO    DATA     node-2 ph=7.15 turb=4.7 tds=215 temp=21.4 flow=12.2 rssi=-86 [NORMAL]
+20:14:32.254 INFO    BUFFER   node-2 BUFFERED ts=1795962572250 depth=13/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:32.254 INFO    DATA     node-3 ph=7.29 turb=6.1 tds=192 temp=21.8 flow=11.9 rssi=-77 [NORMAL]
+20:14:32.254 INFO    BUFFER   node-3 BUFFERED ts=1795962572250 depth=13/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:33.248 INFO    DATA     node-1 ph=6.23 turb=469.8 tds=462 temp=20.4 flow=13.9 rssi=-79 [RISING]
+20:14:33.251 INFO    BUFFER   node-1 BUFFERED ts=1795962573248 depth=14/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:33.251 INFO    DATA     node-2 ph=7.20 turb=4.6 tds=209 temp=21.5 flow=12.2 rssi=-86 [NORMAL]
+20:14:33.251 INFO    BUFFER   node-2 BUFFERED ts=1795962573248 depth=14/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:33.251 INFO    DATA     node-3 ph=7.28 turb=5.9 tds=194 temp=21.9 flow=11.9 rssi=-77 [NORMAL]
+20:14:33.258 INFO    BUFFER   node-3 BUFFERED ts=1795962573248 depth=14/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:34.244 INFO    DATA     node-1 ph=6.20 turb=492.4 tds=483 temp=20.4 flow=14.5 rssi=-78 [RISING]
+20:14:34.246 INFO    BUFFER   node-1 BUFFERED ts=1795962574244 depth=15/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:34.246 INFO    DATA     node-2 ph=7.17 turb=4.6 tds=208 temp=21.5 flow=11.9 rssi=-86 [NORMAL]
+20:14:34.250 INFO    BUFFER   node-2 BUFFERED ts=1795962574244 depth=15/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:34.250 INFO    DATA     node-3 ph=7.26 turb=6.1 tds=189 temp=22.0 flow=11.6 rssi=-77 [NORMAL]
+20:14:34.252 INFO    BUFFER   node-3 BUFFERED ts=1795962574244 depth=15/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:35.239 WARNING STATE    node-1 RISING -> PEAK
+20:14:35.239 INFO    DATA     node-1 ph=6.17 turb=484.9 tds=503 temp=20.5 flow=14.0 rssi=-78 [PEAK]
+20:14:35.239 WARNING THRESH   node-1 BREACH High TDS (Critical) (tds_ppm=503.0) ts_ms=1795962575239
+20:14:35.241 INFO    BUFFER   node-1 BUFFERED ts=1795962575239 depth=16/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:35.241 INFO    DATA     node-2 ph=7.17 turb=4.4 tds=207 temp=21.6 flow=12.0 rssi=-86 [NORMAL]
+20:14:35.245 INFO    BUFFER   node-2 BUFFERED ts=1795962575239 depth=16/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:35.246 INFO    DATA     node-3 ph=7.26 turb=6.1 tds=188 temp=22.1 flow=12.2 rssi=-77 [NORMAL]
+20:14:35.248 INFO    BUFFER   node-3 BUFFERED ts=1795962575239 depth=16/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:36.250 INFO    DATA     node-1 ph=6.16 turb=496.2 tds=518 temp=20.4 flow=14.5 rssi=-77 [PEAK]
+20:14:36.252 INFO    BUFFER   node-1 BUFFERED ts=1795962576250 depth=17/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:36.252 INFO    DATA     node-2 ph=7.19 turb=4.4 tds=206 temp=21.7 flow=12.0 rssi=-86 [NORMAL]
+20:14:36.252 INFO    BUFFER   node-2 BUFFERED ts=1795962576250 depth=17/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:36.252 INFO    DATA     node-3 ph=7.29 turb=6.3 tds=190 temp=22.1 flow=12.2 rssi=-76 [NORMAL]
+20:14:36.256 INFO    BUFFER   node-3 BUFFERED ts=1795962576250 depth=17/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:37.243 INFO    SCENARIO t=  32.0s src=timeline ACTION outage_end node=node-1 (link UP)
+20:14:37.243 INFO    SCENARIO t=  32.0s src=timeline ACTION outage_end node=node-2 (link UP)
+20:14:37.243 INFO    SCENARIO t=  32.0s src=timeline ACTION outage_end node=node-3 (link UP)
+20:14:37.243 INFO    DATA     node-1 ph=6.13 turb=486.9 tds=536 temp=20.5 flow=13.8 rssi=-77 [PEAK]
+20:14:37.247 INFO    BUFFER   node-1 BUFFERED ts=1795962577243 depth=18/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:37.247 INFO    DATA     node-2 ph=7.19 turb=4.5 tds=209 temp=21.7 flow=12.0 rssi=-86 [NORMAL]
+20:14:37.252 INFO    BUFFER   node-2 BUFFERED ts=1795962577243 depth=18/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:37.252 INFO    DATA     node-3 ph=7.29 turb=6.1 tds=194 temp=22.2 flow=12.4 rssi=-76 [NORMAL]
+20:14:37.253 INFO    BUFFER   node-3 BUFFERED ts=1795962577243 depth=18/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:38.241 INFO    DATA     node-1 ph=6.08 turb=494.9 tds=548 temp=20.5 flow=14.0 rssi=-77 [PEAK]
+20:14:38.243 INFO    BUFFER   node-1 BUFFERED ts=1795962578241 depth=19/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:38.243 INFO    DATA     node-2 ph=7.17 turb=4.5 tds=209 temp=21.8 flow=12.4 rssi=-86 [NORMAL]
+20:14:38.243 INFO    BUFFER   node-2 BUFFERED ts=1795962578241 depth=19/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:38.243 INFO    DATA     node-3 ph=7.29 turb=6.0 tds=192 temp=22.2 flow=12.2 rssi=-76 [NORMAL]
+20:14:38.243 INFO    BUFFER   node-3 BUFFERED ts=1795962578241 depth=19/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:38.581 INFO    LINK     node-1 MQTT connected (TLS)
+20:14:38.581 INFO    LINK     node-1 LINK OFFLINE -> ONLINE | link restored, 19 rows pending
+20:14:38.581 INFO    REPLAY   node-1 REPLAY start | depth=19 batch_size=10 (oldest-first, original timestamps)
+20:14:38.597 INFO    LINK     node-3 MQTT connected (TLS)
+20:14:38.597 INFO    LINK     node-3 LINK OFFLINE -> ONLINE | link restored, 19 rows pending
+20:14:38.597 INFO    REPLAY   node-3 REPLAY start | depth=19 batch_size=10 (oldest-first, original timestamps)
+20:14:38.907 INFO    REPLAY   node-1 REPLAY batch rows=10 ts=1795962560245..1795962569248 sent=10 remaining=9 (32 rows/s)
+20:14:38.914 WARNING LINK     node-3 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+20:14:39.218 WARNING LINK     node-1 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+20:14:39.251 INFO    DATA     node-1 ph=6.09 turb=492.1 tds=559 temp=20.5 flow=13.7 rssi=-76 [PEAK]
+20:14:39.254 INFO    BUFFER   node-1 BUFFERED ts=1795962579251 depth=10/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:39.254 INFO    DATA     node-2 ph=7.18 turb=4.6 tds=209 temp=21.9 flow=12.8 rssi=-86 [NORMAL]
+20:14:39.256 INFO    BUFFER   node-2 BUFFERED ts=1795962579251 depth=20/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:39.257 INFO    DATA     node-3 ph=7.26 turb=6.1 tds=188 temp=22.4 flow=11.8 rssi=-77 [NORMAL]
+20:14:39.259 INFO    BUFFER   node-3 BUFFERED ts=1795962579251 depth=20/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:39.532 INFO    LINK     node-2 MQTT connected (TLS)
+20:14:39.532 INFO    LINK     node-2 LINK OFFLINE -> ONLINE | link restored, 20 rows pending
+20:14:39.532 INFO    REPLAY   node-2 REPLAY start | depth=20 batch_size=10 (oldest-first, original timestamps)
+20:14:39.843 INFO    REPLAY   node-2 REPLAY batch rows=10 ts=1795962560245..1795962569248 sent=10 remaining=10 (32 rows/s)
+20:14:40.145 WARNING LINK     node-2 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+20:14:40.244 INFO    DATA     node-1 ph=6.06 turb=471.7 tds=571 temp=20.6 flow=14.0 rssi=-76 [PEAK]
+20:14:40.246 INFO    BUFFER   node-1 BUFFERED ts=1795962580244 depth=11/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:40.246 INFO    DATA     node-2 ph=7.16 turb=4.9 tds=206 temp=22.0 flow=12.7 rssi=-86 [NORMAL]
+20:14:40.246 INFO    BUFFER   node-2 BUFFERED ts=1795962580244 depth=11/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:40.246 INFO    DATA     node-3 ph=7.25 turb=6.1 tds=189 temp=22.4 flow=11.7 rssi=-77 [NORMAL]
+20:14:40.253 INFO    BUFFER   node-3 BUFFERED ts=1795962580244 depth=21/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:41.237 INFO    DATA     node-1 ph=6.06 turb=484.5 tds=584 temp=20.6 flow=14.0 rssi=-77 [PEAK]
+20:14:41.239 INFO    BUFFER   node-1 BUFFERED ts=1795962581237 depth=12/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:41.239 INFO    DATA     node-2 ph=7.16 turb=5.0 tds=208 temp=22.0 flow=13.0 rssi=-86 [NORMAL]
+20:14:41.244 INFO    BUFFER   node-2 BUFFERED ts=1795962581237 depth=12/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:41.244 INFO    DATA     node-3 ph=7.30 turb=6.0 tds=188 temp=22.5 flow=11.9 rssi=-77 [NORMAL]
+20:14:41.246 INFO    BUFFER   node-3 BUFFERED ts=1795962581237 depth=22/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:42.247 INFO    DATA     node-1 ph=6.04 turb=480.1 tds=596 temp=20.6 flow=14.4 rssi=-77 [PEAK]
+20:14:42.247 INFO    BUFFER   node-1 BUFFERED ts=1795962582247 depth=13/5000 rows (db=buffer_20261129_201404_node-1.db)
+20:14:42.247 INFO    DATA     node-2 ph=7.18 turb=4.8 tds=205 temp=22.1 flow=13.2 rssi=-86 [NORMAL]
+20:14:42.247 INFO    BUFFER   node-2 BUFFERED ts=1795962582247 depth=13/5000 rows (db=buffer_20261129_201404_node-2.db)
+20:14:42.247 INFO    DATA     node-3 ph=7.27 turb=6.2 tds=188 temp=22.6 flow=12.0 rssi=-78 [NORMAL]
+20:14:42.254 INFO    BUFFER   node-3 BUFFERED ts=1795962582247 depth=23/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:42.579 INFO    LINK     node-2 MQTT connected (TLS)
+20:14:42.587 INFO    LINK     node-1 MQTT connected (TLS)
+20:14:42.980 INFO    REPLAY   node-2 REPLAY batch rows=10 ts=1795962570241..1795962579251 sent=20 remaining=3 (3 rows/s)
+20:14:42.982 INFO    REPLAY   node-1 REPLAY batch rows=9 ts=1795962570241..1795962578241 sent=19 remaining=4 (2 rows/s)
+20:14:43.239 INFO    DATA     node-1 ph=6.05 turb=479.8 tds=608 temp=20.6 flow=14.1 rssi=-77 [PEAK]
+20:14:43.241 INFO    DATA     node-2 ph=7.16 turb=4.7 tds=206 temp=22.1 flow=13.0 rssi=-86 [NORMAL]
+20:14:43.241 INFO    DATA     node-3 ph=7.28 turb=6.1 tds=188 temp=22.7 flow=12.3 rssi=-78 [NORMAL]
+20:14:43.248 INFO    BUFFER   node-3 BUFFERED ts=1795962583239 depth=24/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:43.287 INFO    REPLAY   node-1 REPLAY batch rows=4 ts=1795962579251..1795962582247 sent=23 remaining=1 (13 rows/s)
+20:14:43.287 INFO    REPLAY   node-2 REPLAY batch rows=3 ts=1795962580244..1795962582247 sent=23 remaining=1 (10 rows/s)
+20:14:43.606 INFO    REPLAY   node-1 REPLAY batch rows=1 ts=1795962583239..1795962583239 sent=24 remaining=0 (3 rows/s)
+20:14:43.606 INFO    REPLAY   node-1 REPLAY complete | rows=24 secs=5.01 rate=4.8 rows/s recovery_s=6.36 depth_before=19
+20:14:43.607 INFO    REPLAY   node-2 REPLAY batch rows=1 ts=1795962583239..1795962583239 sent=24 remaining=0 (3 rows/s)
+20:14:43.607 INFO    REPLAY   node-2 REPLAY complete | rows=24 secs=4.08 rate=5.9 rows/s recovery_s=6.36 depth_before=20
+20:14:43.659 INFO    LINK     node-3 MQTT connected (TLS)
+20:14:43.967 INFO    REPLAY   node-3 REPLAY batch rows=10 ts=1795962560245..1795962569248 sent=10 remaining=14 (2 rows/s)
+20:14:44.248 INFO    DATA     node-1 ph=6.04 turb=454.8 tds=613 temp=20.7 flow=13.8 rssi=-77 [PEAK]
+20:14:44.253 INFO    DATA     node-2 ph=7.15 turb=4.8 tds=211 temp=22.2 flow=13.0 rssi=-85 [NORMAL]
+20:14:44.256 INFO    DATA     node-3 ph=7.26 turb=5.9 tds=193 temp=22.8 flow=12.7 rssi=-78 [NORMAL]
+20:14:44.292 WARNING LINK     node-3 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+20:14:45.244 INFO    DATA     node-1 ph=6.03 turb=480.9 tds=618 temp=20.7 flow=13.7 rssi=-77 [PEAK]
+20:14:45.244 INFO    DATA     node-2 ph=7.18 turb=4.8 tds=211 temp=22.3 flow=13.0 rssi=-85 [NORMAL]
+20:14:45.249 INFO    DATA     node-3 ph=7.27 turb=5.8 tds=193 temp=22.8 flow=12.8 rssi=-77 [NORMAL]
+20:14:45.252 INFO    BUFFER   node-3 BUFFERED ts=1795962585244 depth=16/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:46.237 INFO    DATA     node-1 ph=6.01 turb=493.6 tds=629 temp=20.8 flow=13.7 rssi=-78 [PEAK]
+20:14:46.240 INFO    DATA     node-2 ph=7.15 turb=5.1 tds=210 temp=22.3 flow=12.9 rssi=-85 [NORMAL]
+20:14:46.241 INFO    DATA     node-3 ph=7.27 turb=5.7 tds=196 temp=22.9 flow=13.0 rssi=-77 [NORMAL]
+20:14:46.247 INFO    BUFFER   node-3 BUFFERED ts=1795962586237 depth=17/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:47.248 INFO    DATA     node-1 ph=6.01 turb=502.3 tds=636 temp=20.8 flow=13.3 rssi=-77 [PEAK]
+20:14:47.252 INFO    DATA     node-2 ph=7.16 turb=5.2 tds=209 temp=22.4 flow=12.7 rssi=-84 [NORMAL]
+20:14:47.254 INFO    DATA     node-3 ph=7.33 turb=5.5 tds=196 temp=23.0 flow=13.1 rssi=-77 [NORMAL]
+20:14:47.257 INFO    BUFFER   node-3 BUFFERED ts=1795962587248 depth=18/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:47.702 INFO    LINK     node-3 MQTT connected (TLS)
+20:14:48.037 INFO    REPLAY   node-3 REPLAY batch rows=10 ts=1795962570241..1795962579251 sent=20 remaining=8 (2 rows/s)
+20:14:48.242 INFO    DATA     node-1 ph=6.03 turb=456.6 tds=634 temp=20.8 flow=13.3 rssi=-78 [PEAK]
+20:14:48.243 INFO    DATA     node-2 ph=7.18 turb=5.3 tds=210 temp=22.3 flow=12.5 rssi=-84 [NORMAL]
+20:14:48.243 INFO    DATA     node-3 ph=7.33 turb=5.3 tds=197 temp=23.0 flow=13.4 rssi=-78 [NORMAL]
+20:14:48.352 WARNING LINK     node-3 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+20:14:49.252 INFO    DATA     node-1 ph=6.01 turb=474.8 tds=642 temp=20.8 flow=13.3 rssi=-77 [PEAK]
+20:14:49.252 INFO    DATA     node-2 ph=7.17 turb=5.3 tds=211 temp=22.4 flow=12.2 rssi=-84 [NORMAL]
+20:14:49.258 INFO    DATA     node-3 ph=7.30 turb=5.4 tds=192 temp=23.1 flow=13.3 rssi=-77 [NORMAL]
+20:14:49.260 INFO    BUFFER   node-3 BUFFERED ts=1795962589252 depth=10/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:50.246 INFO    DATA     node-1 ph=6.00 turb=484.0 tds=647 temp=20.9 flow=13.0 rssi=-77 [PEAK]
+20:14:50.248 INFO    DATA     node-2 ph=7.19 turb=5.2 tds=215 temp=22.5 flow=12.6 rssi=-85 [NORMAL]
+20:14:50.248 INFO    DATA     node-3 ph=7.33 turb=5.0 tds=191 temp=23.1 flow=13.4 rssi=-77 [NORMAL]
+20:14:50.254 INFO    BUFFER   node-3 BUFFERED ts=1795962590246 depth=11/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:51.241 INFO    DATA     node-1 ph=5.97 turb=477.4 tds=651 temp=20.9 flow=13.1 rssi=-77 [PEAK]
+20:14:51.245 INFO    DATA     node-2 ph=7.20 turb=5.4 tds=215 temp=22.5 flow=12.7 rssi=-85 [NORMAL]
+20:14:51.248 INFO    DATA     node-3 ph=7.30 turb=4.8 tds=192 temp=23.1 flow=13.7 rssi=-77 [NORMAL]
+20:14:51.251 INFO    BUFFER   node-3 BUFFERED ts=1795962591241 depth=12/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:52.252 INFO    DATA     node-1 ph=6.02 turb=471.2 tds=658 temp=21.0 flow=12.5 rssi=-78 [PEAK]
+20:14:52.254 INFO    DATA     node-2 ph=7.20 turb=5.3 tds=210 temp=22.6 flow=12.5 rssi=-84 [NORMAL]
+20:14:52.257 INFO    DATA     node-3 ph=7.33 turb=5.0 tds=193 temp=23.2 flow=13.8 rssi=-77 [NORMAL]
+20:14:52.260 INFO    BUFFER   node-3 BUFFERED ts=1795962592252 depth=13/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:53.246 INFO    DATA     node-1 ph=5.98 turb=482.6 tds=658 temp=21.0 flow=12.8 rssi=-77 [PEAK]
+20:14:53.246 INFO    DATA     node-2 ph=7.16 turb=5.0 tds=207 temp=22.6 flow=12.6 rssi=-84 [NORMAL]
+20:14:53.246 INFO    DATA     node-3 ph=7.36 turb=5.1 tds=191 temp=23.2 flow=14.2 rssi=-76 [NORMAL]
+20:14:53.257 INFO    BUFFER   node-3 BUFFERED ts=1795962593246 depth=14/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:54.241 INFO    DATA     node-1 ph=6.01 turb=471.1 tds=662 temp=21.1 flow=12.7 rssi=-78 [PEAK]
+20:14:54.244 INFO    DATA     node-2 ph=7.15 turb=5.3 tds=208 temp=22.6 flow=12.4 rssi=-83 [NORMAL]
+20:14:54.244 INFO    DATA     node-3 ph=7.35 turb=5.1 tds=191 temp=23.2 flow=14.3 rssi=-75 [NORMAL]
+20:14:54.244 INFO    BUFFER   node-3 BUFFERED ts=1795962594241 depth=15/5000 rows (db=buffer_20261129_201404_node-3.db)
+20:14:54.857 INFO    LINK     node-3 MQTT connected (TLS)
+20:14:55.165 INFO    REPLAY   node-3 REPLAY batch rows=8 ts=1795962580244..1795962587248 sent=28 remaining=7 (1 rows/s)
+20:14:55.250 INFO    SCENARIO t=  50.0s src=timeline ACTION end -> stopping run
+20:14:55.251 WARNING LINK     node-1 NETWORK FAILURE - connection lost (Normal disconnection); paho will retry with backoff
+20:14:55.251 INFO    LINK     node-1 sink closed | {'generated': 50, 'synced': 50, 'pending': 0, 'evicted': 0}
+20:14:55.258 WARNING LINK     node-2 NETWORK FAILURE - connection lost (Normal disconnection); paho will retry with backoff
+20:14:55.258 INFO    LINK     node-2 sink closed | {'generated': 50, 'synced': 50, 'pending': 0, 'evicted': 0}
+20:14:56.863 WARNING LINK     node-3 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+20:15:00.969 INFO    LINK     node-3 MQTT connected (TLS)
+20:15:01.279 INFO    REPLAY   node-3 REPLAY batch rows=7 ts=1795962588242..1795962594241 sent=35 remaining=0 (1 rows/s)
+20:15:01.279 INFO    REPLAY   node-3 REPLAY complete | rows=35 secs=22.67 rate=1.5 rows/s recovery_s=24.03 depth_before=19
+20:15:01.282 WARNING LINK     node-3 NETWORK FAILURE - connection lost (Normal disconnection); paho will retry with backoff
+20:15:01.282 INFO    LINK     node-3 sink closed | {'generated': 50, 'synced': 50, 'pending': 0, 'evicted': 0}
+20:15:01.282 INFO    SYSTEM   === stop | generated={'node-1': 50, 'node-2': 50, 'node-3': 50} | log=sim_20261129_201404.log ===

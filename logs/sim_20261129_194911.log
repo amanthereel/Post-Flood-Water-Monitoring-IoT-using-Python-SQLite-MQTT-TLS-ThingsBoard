@@ -1,0 +1,39 @@
+19:49:11.245 INFO    SYSTEM   === Edge simulator start | scenario='demo - baseline, intrusion, outage during peak, recovery, supply cut' profile=demo interval=2.0s seed=42 mode=LIVE MQTT ===
+19:49:11.358 INFO    SYSTEM   node-1 'Dhunche Intake' lat=28.1065 lon=85.2976
+19:49:11.381 INFO    SYSTEM   node-2 'Syaphrubesi Tank' lat=28.1636 lon=85.3317
+19:49:11.409 INFO    SYSTEM   node-3 'Trishuli Bazaar Point' lat=27.9167 lon=85.1500
+19:49:11.411 INFO    SYSTEM   commands: e [n] [sev] event | s [n] supply cut | r [n] restore | o outage | u outage end | q quit   (n = node number, omit = all)
+19:49:11.411 INFO    DATA     node-1 ph=7.23 turb=3.8 tds=167 temp=18.9 flow=13.8 rssi=-86 [NORMAL]
+19:49:11.414 INFO    BUFFER   node-1 BUFFERED ts=1795961051411 depth=1/5000 rows (db=buffer_20261129_194911_node-1.db)
+19:49:11.414 INFO    DATA     node-2 ph=7.19 turb=5.3 tds=215 temp=19.4 flow=10.6 rssi=-87 [NORMAL]
+19:49:11.414 INFO    LINK     node-1 LINK waiting for first connection | buffering to SQLite, depth=1
+19:49:11.414 INFO    BUFFER   node-2 BUFFERED ts=1795961051411 depth=1/5000 rows (db=buffer_20261129_194911_node-2.db)
+19:49:11.414 INFO    DATA     node-3 ph=7.26 turb=5.1 tds=196 temp=19.7 flow=13.3 rssi=-78 [NORMAL]
+19:49:11.414 INFO    LINK     node-2 LINK waiting for first connection | buffering to SQLite, depth=1
+19:49:11.420 INFO    BUFFER   node-3 BUFFERED ts=1795961051411 depth=1/5000 rows (db=buffer_20261129_194911_node-3.db)
+19:49:11.420 INFO    LINK     node-3 LINK waiting for first connection | buffering to SQLite, depth=1
+19:49:12.073 WARNING LINK     node-3 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+19:49:12.077 WARNING LINK     node-2 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+19:49:12.077 WARNING LINK     node-1 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+19:49:13.420 INFO    DATA     node-1 ph=7.26 turb=4.0 tds=168 temp=19.0 flow=13.8 rssi=-85 [NORMAL]
+19:49:13.424 INFO    BUFFER   node-1 BUFFERED ts=1795961053420 depth=2/5000 rows (db=buffer_20261129_194911_node-1.db)
+19:49:13.424 INFO    DATA     node-2 ph=7.20 turb=5.1 tds=213 temp=19.5 flow=10.7 rssi=-88 [NORMAL]
+19:49:13.425 INFO    BUFFER   node-2 BUFFERED ts=1795961053420 depth=2/5000 rows (db=buffer_20261129_194911_node-2.db)
+19:49:13.425 INFO    DATA     node-3 ph=7.27 turb=5.4 tds=193 temp=19.8 flow=13.1 rssi=-78 [NORMAL]
+19:49:13.429 INFO    BUFFER   node-3 BUFFERED ts=1795961053420 depth=2/5000 rows (db=buffer_20261129_194911_node-3.db)
+19:49:13.686 WARNING LINK     node-1 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+19:49:13.686 WARNING LINK     node-2 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+19:49:14.542 WARNING LINK     node-3 NETWORK FAILURE - connection lost (Unspecified error); paho will retry with backoff
+19:49:15.415 INFO    DATA     node-1 ph=7.24 turb=4.0 tds=168 temp=19.1 flow=13.6 rssi=-85 [NORMAL]
+19:49:15.419 INFO    BUFFER   node-1 BUFFERED ts=1795961055415 depth=3/5000 rows (db=buffer_20261129_194911_node-1.db)
+19:49:15.419 INFO    DATA     node-2 ph=7.23 turb=5.2 tds=219 temp=19.7 flow=11.1 rssi=-87 [NORMAL]
+19:49:15.422 INFO    BUFFER   node-2 BUFFERED ts=1795961055415 depth=3/5000 rows (db=buffer_20261129_194911_node-2.db)
+19:49:15.422 INFO    DATA     node-3 ph=7.30 turb=5.4 tds=189 temp=20.0 flow=13.2 rssi=-78 [NORMAL]
+19:49:15.425 INFO    BUFFER   node-3 BUFFERED ts=1795961055415 depth=3/5000 rows (db=buffer_20261129_194911_node-3.db)
+19:49:16.096 INFO    SYSTEM   interrupted by user
+19:49:16.096 WARNING LINK     node-1 NETWORK FAILURE - connection lost (Normal disconnection); paho will retry with backoff
+19:49:16.096 INFO    LINK     node-1 sink closed | {'generated': 3, 'synced': 0, 'pending': 3, 'evicted': 0}
+19:49:16.112 WARNING LINK     node-2 NETWORK FAILURE - connection lost (Normal disconnection); paho will retry with backoff
+19:49:16.112 INFO    LINK     node-2 sink closed | {'generated': 3, 'synced': 0, 'pending': 3, 'evicted': 0}
+19:49:16.547 INFO    LINK     node-3 sink closed | {'generated': 3, 'synced': 0, 'pending': 3, 'evicted': 0}
+19:49:16.549 INFO    SYSTEM   === stop | generated={'node-1': 3, 'node-2': 3, 'node-3': 3} | log=sim_20261129_194911.log ===

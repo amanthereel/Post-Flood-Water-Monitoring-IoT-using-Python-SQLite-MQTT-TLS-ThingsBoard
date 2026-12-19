@@ -1,0 +1,15 @@
+ts_ms,node,rule,event,value
+1795962749398,node-1,High Turbidity (Warning),BREACH,69.4
+1795962755409,node-1,Gross Contamination (Critical),BREACH,218.6
+1795962759395,node-2,High Turbidity (Warning),BREACH,59.8
+1795962761404,node-1,pH Low (Critical),BREACH,6.48
+1795962765406,node-2,Gross Contamination (Critical),BREACH,200.4
+1795962769409,node-1,High TDS (Critical),BREACH,526.0
+1795962773412,node-2,pH Low (Critical),BREACH,6.43
+1795962779394,node-2,High TDS (Critical),BREACH,501.0
+1795962841405,node-1,High TDS (Critical),CLEAR,447.0
+1795962843401,node-2,High TDS (Critical),CLEAR,444.0
+1795962859397,node-1,Gross Contamination (Critical),CLEAR,148.4
+1795962861409,node-2,Gross Contamination (Critical),CLEAR,147.9
+1795962885403,node-1,pH Low (Critical),CLEAR,6.7
+1795962889406,node-2,pH Low (Critical),CLEAR,6.7
